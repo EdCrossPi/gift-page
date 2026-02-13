@@ -90,14 +90,14 @@ export const presentes: Presente[] = [
     imageUrl: "https://img.camicado.com.br/item/100039130/zoom/1.jpg",
     categoria: "Cozinha",
   },
-  {
+  /* {
     id: 11,
     title: "Sofá",
     price: 2000,
     imageUrl:
       "https://images-americanas.b2w.io/produtos/7483248150/imagens/sofa-retratil-4-lugares-220-cm-braco-fino-mola-ensacada-italia-veludo-cinza-claro-ns/7483248150_1_large.jpg",
     categoria: "Sala de Estar",
-  },
+  }, */
   {
     id: 12,
     title: "Fechadura Digital",
@@ -358,7 +358,7 @@ export const presentes: Presente[] = [
       "https://www.ctvnews.ca/content/dam/ctv-ecommerce/uploadImg/2025/04/16/kitchen-trash-cans.jpg",
     categoria: "Cozinha",
   },
-  {
+  /*{
     id: 45,
     title: "Jogo de Facas",
     price: 300,
@@ -373,7 +373,7 @@ export const presentes: Presente[] = [
     imageUrl:
       "https://lojawap.vtexassets.com/arquivos/ids/172954/WAP-CAFETEIRA-DIGITAL-AROMA-WCD1500-1.jpg?v=638788599388430000",
     categoria: "Cozinha",
-  },
+  }, */
   {
     id: 47,
     title: "Sanduicheira",
@@ -382,14 +382,14 @@ export const presentes: Presente[] = [
       "https://down-br.img.susercontent.com/file/sg-11134201-7rfff-m3ryg5bq4oivf1",
     categoria: "Cozinha",
   },
-  {
+  /* {
     id: 48,
     title: "Batedeira",
     price: 700,
     imageUrl:
       "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_950,h_618/https://blog.britania.com.br/wp-content/uploads/2023/07/qual-melhor-tigela-batedeira-1024x666.png",
     categoria: "Cozinha",
-  },
+  }, */
   {
     id: 49,
     title: "Liquidificador",
@@ -405,14 +405,14 @@ export const presentes: Presente[] = [
     imageUrl: "https://ehgomes.com.br/wp-content/uploads/2025/05/1MM-1052.webp",
     categoria: "Cozinha",
   },
-  {
+  /* {
     id: 51,
     title: "Conjunto de Potes Herméticos",
     price: 150,
     imageUrl:
       "https://pratikasa.com.br/cdn/shop/files/KitPotesHermeticos4pecas2_1200x.webp?v=1724545400",
     categoria: "Cozinha",
-  },
+  }, */
   {
     id: 52,
     title: "Processador de Alimentos Completo",
@@ -437,14 +437,14 @@ export const presentes: Presente[] = [
       "https://electrolux.vtexassets.com/arquivos/ids/228147-800-800?v=638233989193500000&width=800&height=800&aspect=true",
     categoria: "Eletrodomésticos",
   },
-  {
+  /* {
     id: 55,
     title: "Máquina de Lavar Louça",
     price: 2500,
     imageUrl:
       "https://blog.lojasmm.com/upload/blog/capa/1714423059_lou%C3%A7a_01.png",
     categoria: "Eletrodomésticos",
-  },
+  }, */
   {
     id: 56,
     title: "Cortina blackout",
@@ -595,14 +595,14 @@ export const presentes: Presente[] = [
       "https://a-static.mlcdn.com.br/1500x1500/edredom-queen-300-fios-kacyumara-liso-cinza-satinee-acetinado/madrigalenxovais/8787p/c73a9dd3ab6e413b2821c119929608ad.jpeg",
     categoria: "Quarto",
   },
-  {
+  /* {
     id: 75,
     title: "Almofadas",
     price: 240,
     imageUrl:
       "https://acdn-us.mitiendanube.com/stores/001/035/509/products/design-sem-nome-3231-2e88773d883610ba2d16325727566261-1024-1024.png",
     categoria: "Sala de Estar",
-  },
+  }, */
   {
     id: 76,
     title: "Puffs Decorativos",
@@ -650,14 +650,13 @@ export const presentes: Presente[] = [
       "https://static.mobly.com.br/p/Zanline-Balde-de-Gelo-TC3A9rmico-Inox-22C3l-AlC3A7a-em-Couro-Com-Pegador-e-Container-0539-488887-2.jpg",
     categoria: "Cozinha",
   },
-  {
+  /* {
     id: 82,
     title: "Mixer de Mão",
     price: 220,
-    imageUrl:
-      "https://www.eletrolar.com/wp-content/uploads/2021/04/varejo-scaled-2400x1524_c-850x560.jpg",
+    imageUrl: "https://www.eletrolar.com/wp-content/uploads/2021/04/varejo-scaled-2400x1524_c-850x560.jpg",
     categoria: "Cozinha",
-  },
+  }, */
   {
     id: 83,
     title: "Tábua de Corte",
@@ -681,14 +680,14 @@ export const presentes: Presente[] = [
     imageUrl: "https://m.media-amazon.com/images/I/710CJwvrtyL._AC_SX425_.jpg",
     categoria: "Cozinha",
   },
-  {
+  /* {
     id: 86,
     title: "Toalhas de Rosto e Mão (Conjunto)",
     price: 150,
     imageUrl:
       "https://images.tcdn.com.br/img/img_prod/335857/kit_toalha_de_banho_gigante_e_rosto_unika_karsten_11987_1_20200317153242.jpg",
     categoria: "Banheiro",
-  },
+  }, */
   {
     id: 87,
     title: "Tapete para Sala",
