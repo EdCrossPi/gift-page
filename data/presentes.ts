@@ -229,7 +229,8 @@ export const presentes: Presente[] = [
     id: 28,
     title: "Conjunto de Toalhas",
     price: 280,
-    imageUrl: "https://lojalmpeter.com.br/wp-content/uploads/2023/02/1-2.jpg",
+    imageUrl:
+      "https://www.kurashinity.com/en/column/img/towel/column_towel_03.jpg",
     categoria: "Banheiro",
   },
   {
